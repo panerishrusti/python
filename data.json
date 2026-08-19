@@ -1,0 +1,72 @@
+{
+  "site_title": "PyStart - Learn Python Programming",
+  "nav_brand": "PyStart \ud83d\udc0d",
+  "welcome_heading": "Learn Python Programming, Step by Step",
+  "welcome_text": "PyStart is a free beginner-friendly course to help you learn Python from scratch. Work through the lessons below, and ask our AI tutor for help any time using the chat icon in the corner.",
+
+  "stats": [
+    { "number": "8", "label": "Beginner Lessons" },
+    { "number": "100%", "label": "Free to Learn" },
+    { "number": "24/7", "label": "AI Tutor Support" }
+  ],
+
+  "lessons": [
+    {
+      "number": 1,
+      "title": "Introduction to Python",
+      "text": "What Python is, why it's a great first language, and how to install it on your computer.",
+      "icon": "bi-play-circle"
+    },
+    {
+      "number": 2,
+      "title": "Variables & Data Types",
+      "text": "Learn how to store information using variables, and the basic types: strings, integers, floats, and booleans.",
+      "icon": "bi-box-seam"
+    },
+    {
+      "number": 3,
+      "title": "Operators & Expressions",
+      "text": "Perform math, compare values, and combine conditions using Python's operators.",
+      "icon": "bi-calculator"
+    },
+    {
+      "number": 4,
+      "title": "Conditional Statements",
+      "text": "Make decisions in your code using if, elif, and else statements.",
+      "icon": "bi-signpost-split"
+    },
+    {
+      "number": 5,
+      "title": "Loops",
+      "text": "Repeat actions automatically using for loops and while loops.",
+      "icon": "bi-arrow-repeat"
+    },
+    {
+      "number": 6,
+      "title": "Functions",
+      "text": "Organize your code into reusable blocks using functions and parameters.",
+      "icon": "bi-gear"
+    },
+    {
+      "number": 7,
+      "title": "Lists & Dictionaries",
+      "text": "Store and manage collections of data with lists, tuples, and dictionaries.",
+      "icon": "bi-list-ul"
+    },
+    {
+      "number": 8,
+      "title": "Mini Projects",
+      "text": "Put it all together by building small beginner projects, like a calculator or a quiz game.",
+      "icon": "bi-rocket-takeoff"
+    }
+  ],
+
+  "code_example_title": "Your First Python Program",
+  "code_example": "print(\"Hello, World!\")\n\nname = input(\"What is your name? \")\nprint(\"Nice to meet you, \" + name + \"!\")",
+
+  "quick_replies": [
+    "What is a variable in Python?",
+    "Explain for loops with an example",
+    "What is the difference between a list and a tuple?"
+  ]
+}
